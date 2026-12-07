@@ -1,0 +1,25 @@
+subscription_id     = "<your-subscription-id>"
+resource_group_name = "my-resource-group"
+location            = "westus2"
+
+vm_name     = "eshieldq-gw-1"
+name_prefix = "eshieldq-gw-1"
+
+# Compute Gallery image VERSION id of the build under test
+gallery_image_id = "/subscriptions/<sub>/resourceGroups/<rg>/providers/Microsoft.Compute/galleries/<gallery>/images/<image>/versions/<version>"
+image_variant    = "rel"
+
+# ...or, instead of gallery_image_id, the Azure Marketplace listing (accept its terms once:
+# az vm image terms accept --urn quantumemotionamerica:eshieldq-gateway:full-access:latest)
+# (Secure Boot stays on: the Marketplace image carries the UEFI db, as a gallery version does.)
+# marketplace_image = { publisher = "quantumemotionamerica", offer = "eshieldq-gateway", sku = "full-access" }
+# image_variant     = "prod"
+
+ssh_public_key_file = "~/.ssh/id_rsa.pub"
+
+# narrow this to your own address -- there is deliberately no default
+mgmt_allowed_cidrs = ["203.0.113.4/32"]
+
+tags = {
+  purpose = "validation"
+}
