@@ -1,0 +1,217 @@
+{
+  "_comment": "Provenance and delta declaration for this published tree. `verified_id` is the sha256 of the release asset, or the tag's commit OID for a git-tag artifact, as verified against the publisher's SHA256SUMS and against the recorded first-observation digest. `files` declares what was published unchanged, what was stripped, and what was generated. Nothing here is hand-written.",
+  "artifact": "eshieldq-gateway-terraform",
+  "shape": "hcl-archive",
+  "version": "3.2.3",
+  "release_tag": "terraform/v3.2.3",
+  "verified_id": "cccbbd2b1c951ef78c59c8c00928eaa399f24e45c9f660c27cc586f9e9aad582",
+  "public_repo": "qemcorp/eshieldq-gateway-terraform",
+  "staged_utc": "2026-12-28T18:29:16Z",
+  "source_files": [
+    "LICENSE.md",
+    "README.md",
+    "VERSION",
+    "examples/aws/byo-network/.terraform.lock.hcl",
+    "examples/aws/byo-network/main.tf",
+    "examples/aws/byo-network/variables.tf",
+    "examples/aws/confidential/.terraform.lock.hcl",
+    "examples/aws/confidential/main.tf",
+    "examples/aws/confidential/variables.tf",
+    "examples/aws/single-vm/.terraform.lock.hcl",
+    "examples/aws/single-vm/main.tf",
+    "examples/aws/single-vm/variables.tf",
+    "examples/azure/byo-network/.terraform.lock.hcl",
+    "examples/azure/byo-network/main.tf",
+    "examples/azure/byo-network/variables.tf",
+    "examples/azure/confidential/.terraform.lock.hcl",
+    "examples/azure/confidential/main.tf",
+    "examples/azure/confidential/variables.tf",
+    "examples/azure/single-vm/.terraform.lock.hcl",
+    "examples/azure/single-vm/main.tf",
+    "examples/azure/single-vm/terraform.tfvars.example",
+    "examples/azure/single-vm/variables.tf",
+    "examples/gcp/byo-network/.terraform.lock.hcl",
+    "examples/gcp/byo-network/main.tf",
+    "examples/gcp/byo-network/variables.tf",
+    "examples/gcp/confidential/.terraform.lock.hcl",
+    "examples/gcp/confidential/main.tf",
+    "examples/gcp/confidential/variables.tf",
+    "examples/gcp/single-vm/.terraform.lock.hcl",
+    "examples/gcp/single-vm/main.tf",
+    "examples/gcp/single-vm/variables.tf",
+    "modules/aws/README.md",
+    "modules/aws/main.tf",
+    "modules/aws/outputs.tf",
+    "modules/aws/variables.tf",
+    "modules/aws/version.tf",
+    "modules/aws/versions.tf",
+    "modules/azure/README.md",
+    "modules/azure/main.tf",
+    "modules/azure/outputs.tf",
+    "modules/azure/variables.tf",
+    "modules/azure/version.tf",
+    "modules/azure/versions.tf",
+    "modules/gcp/README.md",
+    "modules/gcp/main.tf",
+    "modules/gcp/outputs.tf",
+    "modules/gcp/variables.tf",
+    "modules/gcp/version.tf",
+    "modules/gcp/versions.tf"
+  ],
+  "files": {
+    "VERBATIM": {
+      "LICENSE.md": {
+        "sha256": "953e6299c0c7618b9d2e2b4e35343bf6feb5170ccf5cff96267839195120f1c6"
+      },
+      "README.md": {
+        "sha256": "efa4068bffc536c53c1224f95888cde8324245f6e50601d983e4f205c5aef4c9"
+      },
+      "VERSION": {
+        "sha256": "8bac95a38f37afadb73bad656f4abdeaea9a73b43bc160a8ba2282b5d61018cf"
+      },
+      "examples/aws/byo-network/.terraform.lock.hcl": {
+        "sha256": "2ba2234c44f4efd26a04afe1f8fe6341e422e0b346a8bf55e3da749696dc76f0"
+      },
+      "examples/aws/byo-network/main.tf": {
+        "sha256": "c592b557a72c1e1de600de212b6a19120cee923971147a79443b369f825e7880"
+      },
+      "examples/aws/byo-network/variables.tf": {
+        "sha256": "1419a5e4c94ef9d8b767633aa69728f381566780fdb65fa3750a464f097e9381"
+      },
+      "examples/aws/confidential/.terraform.lock.hcl": {
+        "sha256": "2ba2234c44f4efd26a04afe1f8fe6341e422e0b346a8bf55e3da749696dc76f0"
+      },
+      "examples/aws/confidential/main.tf": {
+        "sha256": "3edfe533bb37287d591f68e04c596a7c6994840b629d5e0ebd9b24b992c3b2d8"
+      },
+      "examples/aws/confidential/variables.tf": {
+        "sha256": "cd0ec2a58106b26150f2c0f6c997cc183e4e9c024c84eb93987a4714c97c6286"
+      },
+      "examples/aws/single-vm/.terraform.lock.hcl": {
+        "sha256": "2ba2234c44f4efd26a04afe1f8fe6341e422e0b346a8bf55e3da749696dc76f0"
+      },
+      "examples/aws/single-vm/main.tf": {
+        "sha256": "d85f1a51bc38c96e5b51e45691894c3c0d3b8f73a0ecfba4ea407386929bed97"
+      },
+      "examples/aws/single-vm/variables.tf": {
+        "sha256": "7c1877fa8d1ec93413b3ee0f6c618dd86bd03e63484785acd21af82b504ddd34"
+      },
+      "examples/azure/byo-network/.terraform.lock.hcl": {
+        "sha256": "1580c94d084894a7b0f1cdf721b9d2f7c00e6d2b6248ff6f862d9f50470ddc4b"
+      },
+      "examples/azure/byo-network/main.tf": {
+        "sha256": "6735618cefcf87e69692b3c7981d20452bea817971352325777c770b877ebc4e"
+      },
+      "examples/azure/byo-network/variables.tf": {
+        "sha256": "63a39fe70d09cc61ede764dd2c507f32f7bec04ca19d62052e6950a15454a493"
+      },
+      "examples/azure/confidential/.terraform.lock.hcl": {
+        "sha256": "1580c94d084894a7b0f1cdf721b9d2f7c00e6d2b6248ff6f862d9f50470ddc4b"
+      },
+      "examples/azure/confidential/main.tf": {
+        "sha256": "9e085ef86007ebfd1a1b6fb5b13e57532bd54bfe89da86e06f337f0db38402f3"
+      },
+      "examples/azure/confidential/variables.tf": {
+        "sha256": "fb337d2d62b8e1b112106276446eedf12d15ce0ddf0f38e211c6ea678527c033"
+      },
+      "examples/azure/single-vm/.terraform.lock.hcl": {
+        "sha256": "1580c94d084894a7b0f1cdf721b9d2f7c00e6d2b6248ff6f862d9f50470ddc4b"
+      },
+      "examples/azure/single-vm/main.tf": {
+        "sha256": "11fd3eddaea4bad31c6d92f093c9c330c0ccf1dc0843b4c81fc1103dece00b4c"
+      },
+      "examples/azure/single-vm/terraform.tfvars.example": {
+        "sha256": "e03fef0159636f1490594df3681448e20b14c7911d76c7006f8bc0336d0ff9a1"
+      },
+      "examples/azure/single-vm/variables.tf": {
+        "sha256": "7c43589f222646af7083f611c0ddd9bee74328646f1bd5a2b2a9ee7952a3f39f"
+      },
+      "examples/gcp/byo-network/.terraform.lock.hcl": {
+        "sha256": "8143e88b90bea215e9cbc99fe63f9f2d6febea234b30b1657f9aa70df752f453"
+      },
+      "examples/gcp/byo-network/main.tf": {
+        "sha256": "f050d4988c4994bb5bd4680ee1a6ddaf3b501129294addb76ab6cdc58f0fe5b8"
+      },
+      "examples/gcp/byo-network/variables.tf": {
+        "sha256": "7d1affe521ad9e55898af7d4a54f840303df1ae1017165386776c60eb373c4d3"
+      },
+      "examples/gcp/confidential/.terraform.lock.hcl": {
+        "sha256": "8143e88b90bea215e9cbc99fe63f9f2d6febea234b30b1657f9aa70df752f453"
+      },
+      "examples/gcp/confidential/main.tf": {
+        "sha256": "614cecd1fc8fab4a43d861ada83ff3efc1dfd9ce999512fe96a62407c4e4b684"
+      },
+      "examples/gcp/confidential/variables.tf": {
+        "sha256": "1b00bd1fdfdbb13860c29c2a5e3059e8aa99b217c660f9379c8ac4704b39a0a4"
+      },
+      "examples/gcp/single-vm/.terraform.lock.hcl": {
+        "sha256": "8143e88b90bea215e9cbc99fe63f9f2d6febea234b30b1657f9aa70df752f453"
+      },
+      "examples/gcp/single-vm/main.tf": {
+        "sha256": "d65d3591857957d2fa9c9b03b2340753824f84eb2a1c18efe969420f627abe97"
+      },
+      "examples/gcp/single-vm/variables.tf": {
+        "sha256": "e236d45d9d45899b2d410a5f44d600303e5503323e15c481d806f7b7d6568558"
+      },
+      "modules/aws/README.md": {
+        "sha256": "d708709af7ab61871fc422c54a78855d2d6b7a1ef8d10deeb0042ab9827ef4fd"
+      },
+      "modules/aws/main.tf": {
+        "sha256": "85575de025a88f4ee167dcd0f1dc66e929baf97b89d09fcc37b0da26b2a8d8ce"
+      },
+      "modules/aws/outputs.tf": {
+        "sha256": "873498f055c0d40ae77d8c3e017256398e5b572d70b31feafeb043c51f811397"
+      },
+      "modules/aws/variables.tf": {
+        "sha256": "d6ab5d7516494f93b670c722bec14b417af918b4dfe5201a491d141dce5275b9"
+      },
+      "modules/aws/version.tf": {
+        "sha256": "31587dc92dd9f617817382dd82d485eac3fe01766adef8ad63ece5f0aeb9076b"
+      },
+      "modules/aws/versions.tf": {
+        "sha256": "6df862ea3f791ecc63d2813b7241adff6cb8bf073663c7a6060da255f17491bb"
+      },
+      "modules/azure/README.md": {
+        "sha256": "95b2ac404671f09c5bdc94909346c435d27c1528d0e6752de576fe997638645b"
+      },
+      "modules/azure/main.tf": {
+        "sha256": "fc1febed93a11237c2d4039be85846d33ee94352703b7d7e0eed0eae1d78f573"
+      },
+      "modules/azure/outputs.tf": {
+        "sha256": "aecfc49ad1387578e5510482b532f25e80f55eb6afaa19867a2c6360e532ce39"
+      },
+      "modules/azure/variables.tf": {
+        "sha256": "43e00673c57d9e357cb54de529b55afc9f38a8c7fea61487b3bb4ce959168ebd"
+      },
+      "modules/azure/version.tf": {
+        "sha256": "31587dc92dd9f617817382dd82d485eac3fe01766adef8ad63ece5f0aeb9076b"
+      },
+      "modules/azure/versions.tf": {
+        "sha256": "b99289b33a65fd2be31143c1825d2216c246aec762415b17fd53d794663e20f5"
+      },
+      "modules/gcp/README.md": {
+        "sha256": "a03c8100ee1eac7a49187ef0ed3d943db489864cc4e65309bbae26aa4a403cad"
+      },
+      "modules/gcp/main.tf": {
+        "sha256": "51d54d0b5874a740714c01fcc6c7158680b6c85063b78eef14c5be3c5f95593a"
+      },
+      "modules/gcp/outputs.tf": {
+        "sha256": "2667ae15af66bf25bcd397fe3e907625d72cbc6f46a935b8c68a12348d2d38d6"
+      },
+      "modules/gcp/variables.tf": {
+        "sha256": "4321f0ae617ae3df6d8b76db9ff0f5456c352bdebe992b3e23e1efd6f51f2736"
+      },
+      "modules/gcp/version.tf": {
+        "sha256": "31587dc92dd9f617817382dd82d485eac3fe01766adef8ad63ece5f0aeb9076b"
+      },
+      "modules/gcp/versions.tf": {
+        "sha256": "0af789b609f718e29e4624187aa2a4c8b27035b679271b0489c3da095006d62e"
+      }
+    },
+    "REMOVED": [],
+    "GENERATED": [
+      "SECURITY.md",
+      "public_sdk.json"
+    ]
+  }
+}
